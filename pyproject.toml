@@ -1,0 +1,39 @@
+[project]
+name = "persona-studio"
+version = "0.1.0"
+description = "Personality chatbot POC: personas built from documents, refined by interview, served via FastAPI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.14",
+    "fastapi>=0.115",
+    "fastembed>=0.5",
+    "httpx>=0.28",
+    "openai>=1.60",
+    "pydantic-settings>=2.6",
+    "pypdf>=5.1",
+    "python-docx>=1.1",
+    "python-multipart>=0.0.18",
+    "qdrant-client>=1.12",
+    "sqlmodel>=0.0.22",
+    "streamlit>=1.40",
+    "structlog>=24.4",
+    "uvicorn[standard]>=0.32",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

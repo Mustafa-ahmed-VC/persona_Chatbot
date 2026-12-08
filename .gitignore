@@ -1,0 +1,22 @@
+# Secrets (.env.example is the only env file that belongs in git)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Runtime data (SQLite DB, vectors, uploads)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

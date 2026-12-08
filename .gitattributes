@@ -1,0 +1,6 @@
+# Keep LF in the repo and on checkout (the code is written with LF); never touch binaries.
+* text=auto eol=lf
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
